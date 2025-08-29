@@ -1,0 +1,172 @@
+/* Online Purchase Component Styles */
+
+.online-purchase-section {
+  max-width: 42rem;
+  margin: 0 auto;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  color: #6F4E37;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+}
+
+.section-description {
+  color: #333333;
+  font-size: 0.875rem;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+/* Purchase Form */
+.purchase-form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  color: #3E2723;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.form-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.radio-option {
+  width: 100%;
+  padding: 1rem;
+  text-align: left;
+  border-radius: 0.5rem;
+  border: 2px solid #e5e7eb;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  background: white;
+  display: flex;
+  align-items: center;
+}
+
+.radio-option:hover {
+  border-color: #6F4E37;
+  transform: scale(1.02);
+}
+
+.radio-option input {
+  margin-right: 12px;
+  accent-color: #6F4E37;
+}
+
+.radio-option input:checked + .radio-label {
+  color: #3E2723;
+  font-weight: 600;
+}
+
+.radio-option:has(input:checked) {
+  border-color: #6F4E37;
+  background-color: #F5E6D3;
+  color: #3E2723;
+}
+
+.radio-label {
+  color: #333333;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Search Actions */
+.search-actions {
+  margin-bottom: 20px;
+}
+
+.search-query {
+  background: #F5E6D3;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  color: #6F4E37;
+  font-size: 0.875rem;
+  margin: 0 0 2rem 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Button Styles */
+.primary-button {
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 2px solid #6F4E37;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  background: #6F4E37;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.primary-button:hover {
+  border-color: #6F4E37;
+  background: #F5E6D3;
+  color: #3E2723;
+  transform: scale(1.02);
+}
+
+.secondary-button {
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  text-align: center;
+  border-radius: 0.5rem;
+  border: 2px solid #e5e7eb;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  background: white;
+  color: #333333;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.secondary-button:hover {
+  border-color: #6F4E37;
+  transform: scale(1.02);
+}
+
+/* Purchase Notes */
+.purchase-notes {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid #F5E6D3;
+  text-align: center;
+}
+
+.note {
+  color: #6b7280;
+  font-size: 0.75rem;
+  margin: 0.25rem 0;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .online-purchase-section {
+    margin: 0 1rem;
+    margin-bottom: 1.5rem;
+  }
+}
